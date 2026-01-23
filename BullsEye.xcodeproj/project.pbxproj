@@ -13,6 +13,8 @@
 		59ABF8932F22E84A0068313D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 59ABF8912F22E84A0068313D /* Main.storyboard */; };
 		59ABF8952F22E84D0068313D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59ABF8942F22E84D0068313D /* Assets.xcassets */; };
 		59ABF8982F22E84D0068313D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 59ABF8962F22E84D0068313D /* LaunchScreen.storyboard */; };
+		59EAC0CD2F230F2300C81A0A /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59EAC0CC2F230F2300C81A0A /* AboutViewController.swift */; };
+		59EAC0CF2F23140700C81A0A /* BullsEye.html in Resources */ = {isa = PBXBuildFile; fileRef = 59EAC0CE2F23140700C81A0A /* BullsEye.html */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +26,8 @@
 		59ABF8942F22E84D0068313D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		59ABF8972F22E84D0068313D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		59ABF8992F22E84D0068313D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		59EAC0CC2F230F2300C81A0A /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
+		59EAC0CE2F23140700C81A0A /* BullsEye.html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.html; path = BullsEye.html; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,6 +60,8 @@
 		59ABF88A2F22E84A0068313D /* BullsEye */ = {
 			isa = PBXGroup;
 			children = (
+				59EAC0CE2F23140700C81A0A /* BullsEye.html */,
+				59EAC0CC2F230F2300C81A0A /* AboutViewController.swift */,
 				59ABF88B2F22E84A0068313D /* AppDelegate.swift */,
 				59ABF88D2F22E84A0068313D /* SceneDelegate.swift */,
 				59ABF88F2F22E84A0068313D /* ViewController.swift */,
@@ -126,6 +132,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				59ABF8982F22E84D0068313D /* LaunchScreen.storyboard in Resources */,
+				59EAC0CF2F23140700C81A0A /* BullsEye.html in Resources */,
 				59ABF8952F22E84D0068313D /* Assets.xcassets in Resources */,
 				59ABF8932F22E84A0068313D /* Main.storyboard in Resources */,
 			);
@@ -140,6 +147,7 @@
 			files = (
 				59ABF8902F22E84A0068313D /* ViewController.swift in Sources */,
 				59ABF88C2F22E84A0068313D /* AppDelegate.swift in Sources */,
+				59EAC0CD2F230F2300C81A0A /* AboutViewController.swift in Sources */,
 				59ABF88E2F22E84A0068313D /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -292,8 +300,7 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -319,8 +326,7 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
